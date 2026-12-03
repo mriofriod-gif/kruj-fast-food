@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú | KRUJ FAST FOOD</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="page-menu">
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.png" alt="KRUJ" class="logo-img">
+        <span class="logo-text">KRUJ<span>FAST FOOD</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#hamburguesas">Hamburguesas</a>
+        <a href="#papas">Papas</a>
+        <a href="#bebidas">Bebidas</a>
+        <a href="checkout.html" class="nav-cart-link">Pedido</a>
+      </nav>
+      <a href="checkout.html" class="cart-btn" id="cartBtn" aria-label="Ver carrito">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M6 6L5 2H2"/>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="menu-main">
+    <div class="container">
+      <div class="menu-intro">
+        <h1 class="page-title">Menú KRUJ</h1>
+        <p>Elige tu producto, marca las opciones y agrégalo al carrito.</p>
+      </div>
+
+      <!-- HAMBURGUESAS -->
+      <section class="menu-section" id="hamburguesas">
+        <h2 class="menu-section-title">Hamburguesas</h2>
+        <div class="products-grid" id="burgersGrid">
+          <!-- Normal -->
+          <article class="product-card" data-product='{"id":"kruj-normal","name":"KRUJ Normal","price":2.50,"category":"hamburguesa"}'>
+            <div class="product-img-wrap">
+              <img src="assets/burger-normal.jpg" alt="KRUJ Normal" class="product-img" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">KRUJ Normal</h3>
+              <p class="product-desc">Pan, carne 80g, lechuga, tomate, cebolla, vegetales y salsa especial KRUJ.</p>
+              <div class="product-price">$2.50</div>
+              <button type="button" class="btn btn-toggle-options">Personalizar y agregar</button>
+              <div class="options-panel" hidden>
+                <p class="options-title">Opciones</p>
+                <label class="option-check"><input type="checkbox" name="combo" value="1.50" data-label="Combo"> Combo <span>+$1.50</span></label>
+                <label class="option-check"><input type="checkbox" name="tocino" value="0.50" data-label="Tocino ahumado"> Tocino ahumado <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="queso" value="0.50" data-label="Queso cheddar"> Queso cheddar <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="carne" value="1.25" data-label="Carne 90g"> Carne adicional 90g <span>+$1.25</span></label>
+                <label class="option-check"><input type="checkbox" name="papas" value="1.00" data-label="Papas 200g"> Papas 200g <span>+$1.00</span></label>
+                <div class="options-total">Total: <strong class="opt-total">$2.50</strong></div>
+                <button type="button" class="btn btn-add-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Clásica -->
+          <article class="product-card" data-product='{"id":"kruj-clasica","name":"KRUJ Clásica","price":3.00,"category":"hamburguesa"}'>
+            <div class="product-img-wrap">
+              <img src="assets/burger-clasica.jpg" alt="KRUJ Clásica" class="product-img" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">KRUJ Clásica</h3>
+              <p class="product-desc">Pan, carne 100g, queso cheddar, tocino crocante, vegetales y salsa especial KRUJ.</p>
+              <div class="product-price">$3.00</div>
+              <button type="button" class="btn btn-toggle-options">Personalizar y agregar</button>
+              <div class="options-panel" hidden>
+                <p class="options-title">Opciones</p>
+                <label class="option-check"><input type="checkbox" name="combo" value="1.50" data-label="Combo"> Combo <span>+$1.50</span></label>
+                <label class="option-check"><input type="checkbox" name="tocino" value="0.50" data-label="Tocino ahumado"> Tocino ahumado <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="queso" value="0.50" data-label="Queso cheddar"> Queso cheddar <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="carne" value="1.25" data-label="Carne 90g"> Carne adicional 90g <span>+$1.25</span></label>
+                <label class="option-check"><input type="checkbox" name="papas" value="1.00" data-label="Papas 200g"> Papas 200g <span>+$1.00</span></label>
+                <div class="options-total">Total: <strong class="opt-total">$3.00</strong></div>
+                <button type="button" class="btn btn-add-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Smash -->
+          <article class="product-card" data-product='{"id":"kruj-smash","name":"KRUJ Smash","price":3.50,"category":"hamburguesa"}'>
+            <div class="product-img-wrap">
+              <img src="assets/burger-smash.jpg" alt="KRUJ Smash" class="product-img" loading="lazy">
+              <span class="product-badge">Smash</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">KRUJ Smash</h3>
+              <p class="product-desc">Dos carnes Smash 70g c/u (140g), doble cheddar, pepinillos, tocino, vegetales y salsa KRUJ.</p>
+              <div class="product-price">$3.50</div>
+              <button type="button" class="btn btn-toggle-options">Personalizar y agregar</button>
+              <div class="options-panel" hidden>
+                <p class="options-title">Opciones</p>
+                <label class="option-check"><input type="checkbox" name="combo" value="1.50" data-label="Combo"> Combo <span>+$1.50</span></label>
+                <label class="option-check"><input type="checkbox" name="tocino" value="0.50" data-label="Tocino ahumado"> Tocino ahumado <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="queso" value="0.50" data-label="Queso cheddar"> Queso cheddar <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="carne" value="1.25" data-label="Carne 90g"> Carne adicional 90g <span>+$1.25</span></label>
+                <label class="option-check"><input type="checkbox" name="papas" value="1.00" data-label="Papas 200g"> Papas 200g <span>+$1.00</span></label>
+                <div class="options-total">Total: <strong class="opt-total">$3.50</strong></div>
+                <button type="button" class="btn btn-add-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- B&B -->
+          <article class="product-card" data-product='{"id":"kruj-bb","name":"KRUJ B&B (Double Cheese Bacon)","price":4.50,"category":"hamburguesa"}'>
+            <div class="product-img-wrap">
+              <img src="assets/burger-bb.jpg" alt="KRUJ B&B" class="product-img" loading="lazy">
+              <span class="product-badge premium">Premium</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">KRUJ B&B</h3>
+              <p class="product-name-sub">Double Cheese Bacon</p>
+              <p class="product-desc">Dos carnes 100g c/u, doble cheddar, doble tocino, pepinillos, vegetales y salsa especial KRUJ.</p>
+              <div class="product-price">$4.50</div>
+              <button type="button" class="btn btn-toggle-options">Personalizar y agregar</button>
+              <div class="options-panel" hidden>
+                <p class="options-title">Opciones</p>
+                <label class="option-check"><input type="checkbox" name="combo" value="1.50" data-label="Combo"> Combo <span>+$1.50</span></label>
+                <label class="option-check"><input type="checkbox" name="tocino" value="0.50" data-label="Tocino ahumado"> Tocino ahumado <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="queso" value="0.50" data-label="Queso cheddar"> Queso cheddar <span>+$0.50</span></label>
+                <label class="option-check"><input type="checkbox" name="carne" value="1.25" data-label="Carne 90g"> Carne adicional 90g <span>+$1.25</span></label>
+                <label class="option-check"><input type="checkbox" name="papas" value="1.00" data-label="Papas 200g"> Papas 200g <span>+$1.00</span></label>
+                <div class="options-total">Total: <strong class="opt-total">$4.50</strong></div>
+                <button type="button" class="btn btn-add-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PAPAS -->
+      <section class="menu-section" id="papas">
+        <h2 class="menu-section-title">Papas</h2>
+        <div class="products-grid products-grid-2">
+          <article class="product-card" data-product='{"id":"papipollo","name":"Papipollo","price":3.50,"category":"papas"}'>
+            <div class="product-img-wrap">
+              <img src="assets/papipollo.jpg" alt="Papipollo" class="product-img" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Papipollo</h3>
+              <p class="product-desc">Una presa grande de pollo empanizado + 300g de papas + salsas.</p>
+              <div class="product-price">$3.50</div>
+              <button type="button" class="btn btn-toggle-options">Personalizar y agregar</button>
+              <div class="options-panel" hidden>
+                <p class="options-title">Opciones</p>
+                <label class="option-check"><input type="checkbox" name="gaseosa" value="1.00" data-label="Gaseosa KRUJ 700ml"> Gaseosa KRUJ 700 ml <span>+$1.00</span></label>
+                <div class="options-total">Total: <strong class="opt-total">$3.50</strong></div>
+                <button type="button" class="btn btn-add-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-product='{"id":"salchipapa","name":"Salchipapa","price":2.00,"category":"papas"}'>
+            <div class="product-img-wrap">
+              <img src="assets/salchipapa.jpg" alt="Salchipapa" class="product-img" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Salchipapa</h3>
+              <p class="product-desc">300g de papas + chorizo + salsas.</p>
+              <div class="product-price">$2.00</div>
+              <button type="button" class="btn btn-toggle-options">Personalizar y agregar</button>
+              <div class="options-panel" hidden>
+                <p class="options-title">Opciones</p>
+                <label class="option-check"><input type="checkbox" name="gaseosa" value="1.00" data-label="Gaseosa KRUJ 700ml"> Gaseosa KRUJ 700 ml <span>+$1.00</span></label>
+                <div class="options-total">Total: <strong class="opt-total">$2.00</strong></div>
+                <button type="button" class="btn btn-add-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- BEBIDAS -->
+      <section class="menu-section" id="bebidas">
+        <h2 class="menu-section-title">Bebidas</h2>
+        <div class="products-grid products-grid-2">
+          <article class="product-card" data-product='{"id":"jugo","name":"Jugo de naranja KRUJ","price":1.00,"category":"bebida"}'>
+            <div class="product-img-wrap">
+              <img src="assets/jugo.jpg" alt="Jugo KRUJ" class="product-img" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Jugo de naranja KRUJ</h3>
+              <p class="product-desc">Doypack. Jugo de naranja, hielo y pajilla negra.</p>
+              <div class="product-price">$1.00</div>
+              <button type="button" class="btn btn-add-simple">Agregar al carrito</button>
+            </div>
+          </article>
+          <article class="product-card" data-product='{"id":"gaseosa","name":"Gaseosa KRUJ 700ml","price":1.00,"category":"bebida"}'>
+            <div class="product-img-wrap">
+              <img src="assets/gaseosa.jpg" alt="Gaseosa KRUJ" class="product-img" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Gaseosa KRUJ</h3>
+              <p class="product-desc">Botella 700 ml. Etiqueta roja KRUJ.</p>
+              <div class="product-price">$1.00</div>
+              <button type="button" class="btn btn-add-simple">Agregar al carrito</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="menu-cta">
+        <a href="checkout.html" class="btn btn-primary btn-lg">Ir al pedido →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-simple">
+    <div class="container">
+      <p>KRUJ FAST FOOD · WhatsApp 099 087 2459 · Envío $1.00 · Hasta 25 min</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
